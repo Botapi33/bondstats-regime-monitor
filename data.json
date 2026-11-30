@@ -2,26 +2,26 @@
   "ok": true,
   "title": "Bond Market Regime Monitor",
   "asOf": "2026-11-20",
-  "updatedAt": "2026-11-27T16:40:03.330356+00:00",
+  "updatedAt": "2026-11-30T19:13:18.603364+00:00",
   "regime": {
-    "name": "BALANCED TRANSITION",
-    "description": "The major fixed-income signals are mixed. Policy, inflation and credit conditions are not yet pointing decisively toward a single regime."
+    "name": "LATE-CYCLE TIGHTENING",
+    "description": "Real rates remain restrictive and the curve is signalling limited room for policy to stay tight indefinitely. Financial conditions remain late-cycle."
   },
   "signals": {
     "policy": {
       "label": "STABLE",
       "tone": "neutral",
-      "detail": "4.63%"
+      "detail": "4.61%"
     },
     "curve": {
-      "label": "POSITIVE",
-      "tone": "positive",
-      "detail": "28 bp"
+      "label": "FLAT",
+      "tone": "neutral",
+      "detail": "24 bp"
     },
     "realRates": {
       "label": "RESTRICTIVE",
       "tone": "negative",
-      "detail": "2.79%"
+      "detail": "2.73%"
     },
     "credit": {
       "label": "STABLE",
@@ -31,15 +31,15 @@
     "inflation": {
       "label": "COOLING",
       "tone": "positive",
-      "detail": "2.13%"
+      "detail": "2.16%"
     }
   },
   "raw": {
-    "twoYear": 4.63,
-    "tenYear": 4.91,
-    "curve": 0.28,
-    "realYield10Y": 2.79,
+    "twoYear": 4.61,
+    "tenYear": 4.85,
+    "curve": 0.24,
+    "realYield10Y": 2.73,
     "creditIndex": -0.01,
-    "breakeven5Y": 2.13
+    "breakeven5Y": 2.16
   }
 }
