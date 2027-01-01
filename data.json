@@ -2,7 +2,7 @@
   "ok": true,
   "title": "Bond Market Regime Monitor",
   "asOf": "2026-12-25",
-  "updatedAt": "2026-12-31T14:32:05.501849+00:00",
+  "updatedAt": "2027-01-01T14:57:55.456575+00:00",
   "regime": {
     "name": "LATE-CYCLE TIGHTENING",
     "description": "Real rates remain restrictive and the curve is signalling limited room for policy to stay tight indefinitely. Financial conditions remain late-cycle."
@@ -11,17 +11,17 @@
     "policy": {
       "label": "STABLE",
       "tone": "neutral",
-      "detail": "4.85%"
+      "detail": "4.83%"
     },
     "curve": {
       "label": "FLAT",
       "tone": "neutral",
-      "detail": "22 bp"
+      "detail": "23 bp"
     },
     "realRates": {
       "label": "RESTRICTIVE",
       "tone": "negative",
-      "detail": "2.89%"
+      "detail": "2.90%"
     },
     "credit": {
       "label": "STABLE",
@@ -31,15 +31,15 @@
     "inflation": {
       "label": "STABLE",
       "tone": "neutral",
-      "detail": "2.15%"
+      "detail": "2.22%"
     }
   },
   "raw": {
-    "twoYear": 4.85,
-    "tenYear": 5.07,
-    "curve": 0.22,
-    "realYield10Y": 2.89,
+    "twoYear": 4.83,
+    "tenYear": 5.06,
+    "curve": 0.23,
+    "realYield10Y": 2.9,
     "creditIndex": 0.019,
-    "breakeven5Y": 2.15
+    "breakeven5Y": 2.22
   }
 }
